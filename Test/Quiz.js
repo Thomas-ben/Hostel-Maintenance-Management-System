@@ -34,8 +34,7 @@ function getMonthName(month) {
     }
     else if (month === 12) {
         return "December";
-    }
-    else {
+    }    else {
         return "Invalid Month";
     }
 }
